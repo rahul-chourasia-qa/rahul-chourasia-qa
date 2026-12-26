@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Rahul Chourasia 👋
 
-<!--
-**rahul-chourasia-qa/rahul-chourasia-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI-Assisted QA Engineer • Automation • Migration & Performance Testing
 
-Here are some ideas to get you started:
+> *Blending modern test automation with AI workflows to ship faster, catch deeper edge cases, and keep complex migrations rock-solid.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I Focus On
+
+- **AI-Assisted Quality Engineering:** Accelerating test strategy, script generation, debugging, and edge-case discovery using **GitHub Copilot**, **Claude**, and **Gemini**.
+- **Test Automation:** Designing scalable UI & end-to-end frameworks across **Playwright (JavaScript)**, **Selenium (Java)**, **Tricentis TOSCA**, and **Virtuoso**.
+- **Migration & CMS Testing:** Validating high-stakes platform migrations and **Kentico AIRA** implementations—covering content parity, redirects, workflows, and zero-downtime cutovers.
+- **Performance & Technical SEO QA:** Load and stress testing with **Apache JMeter** alongside deep site crawls, status-code audits, and SEO validation using **Screaming Frog**.
+
+---
+
+### Core Toolkit
+
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **AI-Assisted QA** | GitHub Copilot, Claude, Gemini |
+| **Test Automation** | Playwright (JavaScript), Selenium (Java), TOSCA, Virtuoso |
+| **CMS & Migration QA** | Kentico AIRA, Migration Testing |
+| **Performance & SEO Auditing** | Apache JMeter, Screaming Frog |
+
+---
+
+*Always exploring smarter ways to pair AI with quality engineering.*
